@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+    border: 1px solid black;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2%;
+}
+
+.bar {
+    display: flex;
+    gap: 30px;
+}
+
+.bar a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+h1 {
+    font-size: 150px;
+    text-align: center;
+}
+
+main > p{
+    text-align: center;
+    padding: 50px;
+}
+
+.bar2 {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.bar2 > div {
+    width: 500px;
+}

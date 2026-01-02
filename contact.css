@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+    border: 1px solid black;
+    height: 10vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2%;
+}
+
+.bar {
+    display: flex;
+    gap: 30px;
+}
+
+.bar a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.adress > h1 {
+    text-align: center;
+    padding: 30px;
+}
+
+main {
+    box-shadow: 0 7px 7px;
+    height: 30vh;
+    justify-content: center;
+    margin: 40px 60px 40px;
+    background: url(photos/form_background.jpg) center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+h2 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+textarea.taille {
+  resize: vertical;
+  max-height: 130px;
+  min-height: 80px;
+}
+
+.envoyer{
+    background-color: black;
+    color: white;
+    margin-top: 10px;
+}
+
+.bar2 {
+    border: 1px solid black;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+.bar2 > div {
+    width: 500px;
+}
